@@ -1,0 +1,3 @@
+-- Data is loaded by the seed.ts script, not this file.
+-- This placeholder exists because docker-compose mounts it as 02_seed.sql.
+-- Run: npm run seed   (from the ipl-db directory)
